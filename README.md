@@ -1,4 +1,7 @@
 # VEKTOR Memory
+<a href="https://youtu.be/6WROA9cqkqA"><img width="480" height="270" alt="VEKTOR video (opens on YouTube)" src="https://github.com/user-attachments/assets/6c8fb201-fdba-4605-b15d-643ce07eb17d" /></a>
+
+[Watch the video on YouTube](https://youtu.be/6WROA9cqkqA)
 
 AI agents forget everything when a session ends, so each new run spends tokens rebuilding context and repeats work that was already done.
 
@@ -13,9 +16,7 @@ VEKTOR Slipstream is a local-first memory SDK, CLI and MCP server that gives age
 
 Commercial software with a 7-day free trial. [Download](https://vektormemory.com/downloads) · [Docs](https://vektormemory.com/docs) · [Pricing](https://vektormemory.com/product#pricing) · [Benchmarks](https://vektormemory.com/research)
 
-<a href="https://youtu.be/6WROA9cqkqA"><img width="480" height="270" alt="VEKTOR video (opens on YouTube)" src="https://github.com/user-attachments/assets/6c8fb201-fdba-4605-b15d-643ce07eb17d" /></a>
 
-[Watch the video on YouTube](https://youtu.be/6WROA9cqkqA)
 
 ![Memory graph view showing linked memories](images/memory-graph.png)
 
