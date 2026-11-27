@@ -9,7 +9,7 @@ VEKTOR Slipstream is a local-first memory SDK, CLI and MCP server that gives age
 
 - **Memory on your machine.** Stored in SQLite and embedded locally with ONNX, with no embedding API key or cost.
 - **Hybrid recall.** BM25 keyword search and vector search, fused with Reciprocal Rank Fusion. Warm recall takes about 4 ms in the app.
-- **Memory graph.** Semantic, causal, temporal and entity links between what the agent has saved.
+- **Memory graph.** Five layers of links between saved memories: semantic, causal, temporal, entity and procedural.
 - **Curated writes.** Each new memory is checked against existing ones, then added, updated, deleted or skipped.
 - **MCP tools.** 80+ tools for memory, web fetch, SSH with approval and rollback, and an encrypted credential vault.
 - **Works where you do.** Node.js API, CLI, Claude Desktop extension, Claude Code, LangChain and OpenAI Agents SDK.
