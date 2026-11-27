@@ -2,6 +2,8 @@
 
 # VEKTOR MEMORY - Slipstream
 
+https://youtu.be/6WROA9cqkqA
+
 ## 600+ models BYOK · 60+ MCP tools · Ollama Local & Cloud 
 ## Novel Technology · Privacy Enhanced · Data Sovereignty
 
