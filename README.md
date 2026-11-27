@@ -2,7 +2,8 @@
 
 # VEKTOR MEMORY - Slipstream
 
-https://youtu.be/6WROA9cqkqA
+<img width="480" height="270" alt="vektor memeory ad 23rd nov" src="https://github.com/user-attachments/assets/6c8fb201-fdba-4605-b15d-643ce07eb17d" />
+
 
 ## 600+ models BYOK · 60+ MCP tools · Ollama Local & Cloud 
 ## Novel Technology · Privacy Enhanced · Data Sovereignty
