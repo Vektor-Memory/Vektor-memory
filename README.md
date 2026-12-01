@@ -30,13 +30,13 @@ Commercial software with a 7-day free trial. [Download](https://vektormemory.com
 
 All 1,540 questions (categories 1 to 4), one run, research setup.
 
-| Question type | Our grading prompt | Mem0's public prompt |
-|---|---|---|
-| Single-hop | 93.0% | 96.1% |
-| Temporal | 89.1% | 95.6% |
-| Multi-hop | 74.1% | 93.6% |
-| Open-domain | 66.7% | 76.0% |
-| All | 87.1% | 94.3% |
+| Question type | Score |
+|---|---|
+| Single-hop | 93.0% |
+| Temporal | 89.1% |
+| Multi-hop | 74.1% |
+| Open-domain | 66.7% |
+| All | 87.1% |
 
 Answers: DeepSeek V4.1 Flash. Grader: GLM-5.3-Flash. Memory: local search for up to 150 notes with extra searches written by the model. About 8,300 tokens per answer; median local search 18 ms.
 
