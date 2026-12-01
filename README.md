@@ -26,6 +26,24 @@ Commercial software with a 7-day free trial. [Download](https://vektormemory.com
 |---|---|
 | ![Memory health dashboard](images/memory-health.png) | ![MCP tool browser](images/mcp-tools.png) |
 
+## LongMemEval, November 2026
+
+All 500 questions, oracle variant, one run.
+
+| Question type | Score |
+|---|---|
+| Single-session (user) | 95.7% |
+| Knowledge updates | 91.7% |
+| Single-session (assistant) | 91.1% |
+| Temporal reasoning | 91.0% |
+| Preference (30 questions) | 86.7% |
+| Multi-session counting | 83.8% |
+| All | 89.6% |
+
+Answers: GLM-5.3-Flash. Graders: GLM-5.3-Flash and DeepSeek V4.1 Flash, scores averaged. Memories saved with gpt-oss:120b, 30 memories per ordinary question and more for counting and time questions.
+
+Some fixes came from reading earlier misses, so read the score as optimistic. The oracle variant is not comparable with full-variant results. [Setup and limits](https://vektormemory.com/research#benchmark-nov).
+
 ## LoCoMo, December 2026
 
 All 1,540 questions (categories 1 to 4), one run, research setup.
